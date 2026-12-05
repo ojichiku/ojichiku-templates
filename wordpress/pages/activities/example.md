@@ -2,7 +2,7 @@
 
 ![架空の記入例による本文レイアウト](preview.png)
 
-[このデザインのひな形](template.html) ・ [記入済みのブロック](example.html) ・ [6種類の一覧](../../README.md)
+[このデザインのひな形](template.html) ・ [記入済みのブロック](example.html) ・ [テンプレート一覧](../../README.md)
 
 まちの読書会
 

@@ -1,0 +1,91 @@
+<!-- wp:paragraph -->
+<p>「2」と「10」を小さい順に並べたつもりが、「10」が先に来ました。同じ数字を使って、並べ替える値の種類だけを変えてみます。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">試した環境</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Python 3.12.3で確認しました。以下のコードはPython 3の対話画面で1行ずつ試せます。printは、かっこの中の結果を画面に表示する命令です。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">文字として並べたとき</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>引用符で囲んだ "2" と "10" は文字列です。sortedは受け取った値を順に並べた新しいリストを返します。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:code -->
+<pre class="wp-block-code"><code>print(sorted(["2", "10"]))</code></pre>
+<!-- /wp:code -->
+
+<!-- wp:paragraph -->
+<p>実行結果</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:code -->
+<pre class="wp-block-code"><code>['10', '2']</code></pre>
+<!-- /wp:code -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">なぜ「10」が先になるのか</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>文字列は先頭の文字から比べます。「10」の最初の文字は「1」、「2」の最初の文字は「2」です。この時点で「1」が先なので、「10」が先に並びます。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">引用符を外して整数にする</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>今度は引用符を外し、整数の2と10を渡します。並べ替えに使う命令と入力の順番は同じです。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:code -->
+<pre class="wp-block-code"><code>print(sorted([2, 10]))</code></pre>
+<!-- /wp:code -->
+
+<!-- wp:paragraph -->
+<p>実行結果</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:code -->
+<pre class="wp-block-code"><code>[2, 10]</code></pre>
+<!-- /wp:code -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">冊数を並べたいとき</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>本の冊数を少ない順に表示したいときは、冊数を整数として用意します。自分のコードで並び順が不思議に見えたら、まず入力の数字に引用符が付いているかを確認してみてください。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">数字が文字列で届いたら</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>表から取り込んだ冊数が文字列のときは、並べ替える基準だけを整数にできます。key=int を指定すると、整数に変換した値で順序を決め、元の文字列を返します。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:code -->
+<pre class="wp-block-code"><code>print(sorted(["2", "10"], key=int))</code></pre>
+<!-- /wp:code -->
+
+<!-- wp:code -->
+<pre class="wp-block-code"><code>['2', '10']</code></pre>
+<!-- /wp:code -->
+
+<!-- wp:paragraph -->
+<p>結果には引用符が残ります。空欄や「未集計」を含む列ではそのまま整数に変換できないため、先に各値の内容を確認します。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>このブログについて（プロフィール）</p>
+<!-- /wp:paragraph -->
