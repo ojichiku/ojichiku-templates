@@ -17,6 +17,7 @@ WordPressのサイト制作、Excelでの工程管理、Pythonプロジェクト
 
 [日付連動ガントチャート（試作版）](excel/gantt/README.md)には、日本語・英語それぞれの空欄版、7作業の記入例、A3横の印刷見本があります。開始日と終了日を入力すると、予定期間が帯で表示されます。
 
+- [請求と入金の突合表（空欄版・記入例）](excel/payment-reconciliation/README.md)で、確認済みの請求IDごとに分割入金・残額・過入金を確認できます。
 ## Python
 
 [Pythonプロジェクトの汎用テンプレート](python/general/README.md)には、uv・venvの環境準備手順、Git用の除外設定と改行設定があります。
